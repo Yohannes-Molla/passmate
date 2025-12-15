@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 92.5%;
+    /* Scales down all rem usage slightly */
+  }
+
+  body {
+    @apply bg-cream-50 text-slate-900 text-sm antialiased selection:bg-primary-500 selection:text-white transition-colors duration-300;
+  }
+
+  .dark body {
+    @apply bg-slate-900 text-slate-50;
+  }
+}
