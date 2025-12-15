@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Moon, Sun, Shield, HelpCircle, ChevronRight, LogOut, Bell, Key } from 'lucide-react';
+import { Moon, Sun, HelpCircle, ChevronRight, LogOut, Bell, Key } from 'lucide-react';
 import { studentService } from '../services/studentService';
 
 const Settings = () => {
